@@ -17,6 +17,7 @@
 
 ## 开源项目
 
+- **[defou-workflow-agent](https://github.com/wangdefou-dev/defou-workflow-agent)**：全自动内容创作流水线，从抓热点、生成初稿到爆款验证，一条命令跑完。
 - **[MarkX](https://github.com/wangdefou-dev/MarkX)**：原生 macOS 的 X 长文归档工具，保存正文、原图和视频，导出 Markdown，支持全文搜索和定时同步。官网 [markx.defou.ai](https://markx.defou.ai)
 - **[defou-cloudflare-shop](https://github.com/wangdefou-dev/defou-cloudflare-shop)**：跑在 Cloudflare Workers 上的独立商城，后台可改文案和配图，自带 Stripe 支付、库存、发货、优惠券和退款，MIT 许可。
 - **[twitter-article-to-markdown](https://github.com/wangdefou-dev/twitter-article-to-markdown)**：Claude Code Skill，把 X 长文存成干净的 Markdown。
